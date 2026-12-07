@@ -1,0 +1,644 @@
+{
+  "generated_at": "2026-12-06T18:02:25.187340+00:00",
+  "seed": 42,
+  "bottleneck": {
+    "models": {
+      "logistic_regression": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "inference_time_ms": 0.0012,
+        "confusion_matrix": [
+          [
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            80,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            80,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80
+          ]
+        ],
+        "class_labels": [
+          "cpu_bottleneck",
+          "disk_io_bottleneck",
+          "excessive_background",
+          "multiple_bottlenecks",
+          "normal",
+          "ram_pressure",
+          "suspicious_process",
+          "thermal_limitation"
+        ]
+      },
+      "decision_tree": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "inference_time_ms": 0.0009,
+        "confusion_matrix": [
+          [
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            80,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            80,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80
+          ]
+        ],
+        "class_labels": [
+          "cpu_bottleneck",
+          "disk_io_bottleneck",
+          "excessive_background",
+          "multiple_bottlenecks",
+          "normal",
+          "ram_pressure",
+          "suspicious_process",
+          "thermal_limitation"
+        ]
+      },
+      "random_forest": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "inference_time_ms": 0.1403,
+        "confusion_matrix": [
+          [
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            80,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            80,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80
+          ]
+        ],
+        "class_labels": [
+          "cpu_bottleneck",
+          "disk_io_bottleneck",
+          "excessive_background",
+          "multiple_bottlenecks",
+          "normal",
+          "ram_pressure",
+          "suspicious_process",
+          "thermal_limitation"
+        ]
+      },
+      "xgboost": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "inference_time_ms": 0.013,
+        "confusion_matrix": [
+          [
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            80,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            80,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            80,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            80
+          ]
+        ],
+        "class_labels": [
+          "cpu_bottleneck",
+          "disk_io_bottleneck",
+          "excessive_background",
+          "multiple_bottlenecks",
+          "normal",
+          "ram_pressure",
+          "suspicious_process",
+          "thermal_limitation"
+        ]
+      }
+    },
+    "ablation_study": [
+      {
+        "experiment": "Exp A: Resource Telemetry Only",
+        "feature_count": 6,
+        "accuracy": 0.8438,
+        "precision": 0.8408,
+        "recall": 0.8438,
+        "f1_score": 0.8408,
+        "false_positive_rate": 0.0125,
+        "inference_time_ms": 0.0068
+      },
+      {
+        "experiment": "Exp B: Resource + Thermal",
+        "feature_count": 9,
+        "accuracy": 0.9625,
+        "precision": 0.9632,
+        "recall": 0.9625,
+        "f1_score": 0.9626,
+        "false_positive_rate": 0.0125,
+        "inference_time_ms": 0.0075
+      },
+      {
+        "experiment": "Exp C: Resource + Security",
+        "feature_count": 9,
+        "accuracy": 0.9922,
+        "precision": 0.9922,
+        "recall": 0.9922,
+        "f1_score": 0.9922,
+        "false_positive_rate": 0.0125,
+        "inference_time_ms": 0.0116
+      },
+      {
+        "experiment": "Exp D: Combined Cross-Domain",
+        "feature_count": 12,
+        "accuracy": 0.9984,
+        "precision": 0.9985,
+        "recall": 0.9984,
+        "f1_score": 0.9984,
+        "false_positive_rate": 0.0125,
+        "inference_time_ms": 0.0103
+      }
+    ],
+    "dataset_rows": 3200,
+    "train_rows": 2560,
+    "test_rows": 640
+  },
+  "thermal": {
+    "horizons": {
+      "30s": {
+        "ridge_temporal": {
+          "mae": 1.064,
+          "rmse": 1.496,
+          "r2": 0.9929,
+          "residual_std": 1.495
+        },
+        "random_forest": {
+          "mae": 1.175,
+          "rmse": 1.739,
+          "r2": 0.9904,
+          "residual_std": 1.739
+        },
+        "xgboost": {
+          "mae": 1.176,
+          "rmse": 1.743,
+          "r2": 0.9904,
+          "residual_std": 1.741
+        }
+      },
+      "60s": {
+        "ridge_temporal": {
+          "mae": 1.903,
+          "rmse": 2.701,
+          "r2": 0.9767,
+          "residual_std": 2.696
+        },
+        "random_forest": {
+          "mae": 2.028,
+          "rmse": 2.959,
+          "r2": 0.9721,
+          "residual_std": 2.956
+        },
+        "xgboost": {
+          "mae": 2.031,
+          "rmse": 2.888,
+          "r2": 0.9734,
+          "residual_std": 2.885
+        }
+      },
+      "5m": {
+        "ridge_temporal": {
+          "mae": 9.93,
+          "rmse": 12.377,
+          "r2": 0.4906,
+          "residual_std": 12.32
+        },
+        "random_forest": {
+          "mae": 9.651,
+          "rmse": 12.049,
+          "r2": 0.5172,
+          "residual_std": 11.953
+        },
+        "xgboost": {
+          "mae": 9.3,
+          "rmse": 11.785,
+          "r2": 0.5381,
+          "residual_std": 11.719
+        }
+      }
+    },
+    "train_rows": 1751,
+    "test_rows": 584
+  },
+  "malware_static": {
+    "models": {
+      "random_forest": {
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            220,
+            0
+          ],
+          [
+            0,
+            220
+          ]
+        ],
+        "class_labels": [
+          "benign",
+          "suspicious_pe"
+        ],
+        "inference_time_ms": 0.2432
+      },
+      "xgboost": {
+        "accuracy": 0.9977,
+        "precision": 1.0,
+        "recall": 0.9955,
+        "f1_score": 0.9977,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            220,
+            0
+          ],
+          [
+            1,
+            219
+          ]
+        ],
+        "class_labels": [
+          "benign",
+          "suspicious_pe"
+        ],
+        "inference_time_ms": 0.0097
+      }
+    },
+    "dataset_rows": 2200,
+    "domain_note": "Trained exclusively on static PE/file-structure features; not applied to memory-forensic schemas."
+  },
+  "self_supervised": {
+    "method": "Masked Telemetry Reconstruction Autoencoder (12->16->6->16->12)",
+    "normal_train_samples": 300,
+    "threshold_95pct_mse": 1.0608,
+    "precision": 0.9836,
+    "recall": 1.0,
+    "f1_score": 0.9917,
+    "auroc": 1.0,
+    "false_positive_rate": 0.05,
+    "mean_normal_mse": 0.5413,
+    "mean_anomaly_mse": 10.424
+  },
+  "federated_learning": {
+    "centralized_accuracy": 1.0,
+    "fedavg_final_accuracy": 0.9969,
+    "fedavg_final_f1": 0.9969,
+    "clients": [
+      {
+        "client": "Client A (Ultrabook 8GB)",
+        "samples": 644,
+        "local_only_accuracy": 0.375
+      },
+      {
+        "client": "Client B (Workstation 32GB)",
+        "samples": 926,
+        "local_only_accuracy": 0.5
+      },
+      {
+        "client": "Client C (Gaming / Dev Laptop)",
+        "samples": 654,
+        "local_only_accuracy": 0.375
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "global_accuracy": 0.9187,
+        "global_f1": 0.925,
+        "comm_kb": 2.438
+      },
+      {
+        "round": 2,
+        "global_accuracy": 0.975,
+        "global_f1": 0.9754,
+        "comm_kb": 2.438
+      },
+      {
+        "round": 3,
+        "global_accuracy": 0.9844,
+        "global_f1": 0.9845,
+        "comm_kb": 2.438
+      },
+      {
+        "round": 4,
+        "global_accuracy": 0.9953,
+        "global_f1": 0.9953,
+        "comm_kb": 2.438
+      },
+      {
+        "round": 5,
+        "global_accuracy": 0.9953,
+        "global_f1": 0.9953,
+        "comm_kb": 2.438
+      },
+      {
+        "round": 6,
+        "global_accuracy": 0.9969,
+        "global_f1": 0.9969,
+        "comm_kb": 2.438
+      }
+    ],
+    "privacy_note": "Only model parameter vectors are aggregated across non-IID clients; raw telemetry stays local. Formal differential privacy noise is not enabled in this baseline."
+  }
+}
