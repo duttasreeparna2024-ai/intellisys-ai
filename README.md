@@ -10,7 +10,7 @@
 
 **From Monitoring Computer Performance to Understanding, Predicting and Simulating System Behaviour.**
 
-[Overview](#-overview--problem-solved) • [Demo Gallery](#-live-demo-gallery) • [Architecture](#-system-architecture) • [CausalMind](#-causalmind-ai--mathematical-foundations) • [Results](#-experimental-results) • [Paper & PPT](#-research-paper--presentation) • [Install](#-installation--execution)
+[Overview](#-overview) • [Demo Gallery](#-live-demo-gallery) • [Architecture](#-system-architecture) • [CausalMind](#-causalmind-ai--counterfactual-digital-twin) • [Results](#-experimental-results) • [Paper & PPT](#-research-paper--presentation) • [Install](#-installation--execution)
 
 </div>
 
@@ -56,13 +56,10 @@ Traditional task managers show isolated numbers (`CPU 82%`, `RAM 89%`, `Disk 95%
 | :---: | :---: |
 | [![Command Center](research/screenshots/01_command_center.png)](research/screenshots/01_command_center.png) | [![CausalMind AI](research/screenshots/02_causalmind_twin.png)](research/screenshots/02_causalmind_twin.png) |
 
-### All Platform Modules *(Click any image to view full size)*
-| Module | Preview | Module | Preview |
-|---|---|---|---|
-| **AI Root-Cause Diagnostics** | [![Diagnostics](research/screenshots/06_diagnostics_slow.png)](research/screenshots/06_diagnostics_slow.png) | **Thermal Intelligence** | [![Thermal](research/screenshots/04_thermal.png)](research/screenshots/04_thermal.png) |
-| **Static Malware Scanner** | [![Security](research/screenshots/07_security_scanner.png)](research/screenshots/07_security_scanner.png) | **Process & Hardware Inspector** | [![Process](research/screenshots/05_process_inspector.png)](research/screenshots/05_process_inspector.png) |
-| **Accelerator & Benchmark Arena** | [![Optimizer](research/screenshots/08_optimizer_arena.png)](research/screenshots/08_optimizer_arena.png) | **10-Scenario Simulation & Incidents** | [![Simulation](research/screenshots/09_simulation_incidents.png)](research/screenshots/09_simulation_incidents.png) |
-| **ML Research Lab (Confusion Matrix)** | [![Research](research/screenshots/03_ml_research.png)](research/screenshots/03_ml_research.png) | **Local Agent & Viva Docs** | [![Agent](research/screenshots/10_agent_viva_docs.png)](research/screenshots/10_agent_viva_docs.png) |
+### Additional Live Modules *(Click any image to view full size)*
+| Thermal Intelligence | Process & Hardware Inspector | ML Research Lab (Confusion Matrix) |
+| :---: | :---: | :---: |
+| [![Thermal](research/screenshots/04_thermal.png)](research/screenshots/04_thermal.png) | [![Process](research/screenshots/05_process_inspector.png)](research/screenshots/05_process_inspector.png) | [![Research](research/screenshots/03_ml_research.png)](research/screenshots/03_ml_research.png) |
 
 ---
 
