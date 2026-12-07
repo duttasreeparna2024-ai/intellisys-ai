@@ -2,10 +2,46 @@
 
 **Real-Time Explainable Computer Health Diagnosis, Thermal Anomaly Forecasting, Behavioral Security Analysis & Counterfactual Causal Digital Twin Platform**
 
-> **Author & Developer:** **Sreeparna Dutta** — Department of Computer Science (AI & ML) *(Individual Self-Done Research & Engineering Project)*  
+[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-1Hz_WebSockets-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![React](https://img.shields.io/badge/React-18_%2B_TypeScript-61DAFB?logo=react&logoColor=black)](https://react.dev/)
+[![XGBoost](https://img.shields.io/badge/ML-XGBoost_%2B_Exact_TreeSHAP-8B5CF6)](https://xgboost.readthedocs.io/)
+[![Department](https://img.shields.io/badge/Dept._of_Computer_Science-AI_%26_ML-06B6D4)](#)
+
+> **Author & Developer:** **Sreeparna Dutta** — Department of Computer Science (AI & ML) *(Individual Self-Done Project)*  
 > **Project Paper PDF:** [IntelliSys_AI_Project_Paper_Sreeparna_Dutta.pdf](research/IntelliSys_AI_Project_Paper_Sreeparna_Dutta.pdf)  
 > **10-Slide Presentation PDF:** [IntelliSys_AI_Presentation_10_Slides_Sreeparna_Dutta.pdf](research/IntelliSys_AI_Presentation_10_Slides_Sreeparna_Dutta.pdf)  
-> **Live Cloud Demo:** *(Deploy this repo on Render using `render.yaml` / `Dockerfile` and paste your `https://...` URL here)*
+> **Live Cloud Demo:** *(Deploy on Render using `render.yaml` / `Dockerfile` and paste your `https://...` URL here)*
+
+---
+
+## Live Website Demo Gallery (All 10 Modules)
+
+### 1. Command Center — 1 Hz Real-Time OS Telemetry & AI Health Gauge
+![Command Center Live Telemetry](research/screenshots/01_command_center.png)
+
+### 2. CausalMind AI — Counterfactual Causal Digital Twin (`do(X = x)`)
+![CausalMind Digital Twin](research/screenshots/02_causalmind_twin.png)
+
+### 3. AI Root-Cause Diagnostics & Thermal Intelligence
+| AI Root-Cause Analyzer ("Why Is My PC Slow?") | Thermal Intelligence (Honest Sensor Disclosure) |
+| :---: | :---: |
+| ![AI Root-Cause Diagnostics](research/screenshots/06_diagnostics_slow.png) | ![Thermal Intelligence](research/screenshots/04_thermal.png) |
+
+### 4. Cybersecurity Scanner & Live Process Inspector
+| AI Malware & Static Entropy Scanner | Live Process & Hardware Inspector |
+| :---: | :---: |
+| ![AI Malware Scanner](research/screenshots/07_security_scanner.png) | ![Process Inspector](research/screenshots/05_process_inspector.png) |
+
+### 5. Performance Accelerator & 10-Scenario Simulation Lab
+| System Accelerator & Benchmark Arena | 10-Scenario Fault Simulation & Incident Feed |
+| :---: | :---: |
+| ![Accelerator and Arena](research/screenshots/08_optimizer_arena.png) | ![Simulation and Incidents](research/screenshots/09_simulation_incidents.png) |
+
+### 6. ML Research Lab & Local Agent / Viva Docs
+| ML Research Lab & 8×8 Confusion Matrix | Local Agent Setup, Architecture & Viva Q&A |
+| :---: | :---: |
+| ![ML Research Lab](research/screenshots/03_ml_research.png) | ![Agent Setup and Viva Docs](research/screenshots/10_agent_viva_docs.png) |
 
 ---
 
@@ -116,7 +152,7 @@ intellisys-ai/
 ├── frontend/             # Vite + React 18 + TypeScript + Tailwind CSS + Recharts UI
 ├── local-agent/          # Standalone localhost-only Python telemetry & security agent
 ├── ml/                   # Offline training (train_all.py), datasets & versioned .joblib artifacts
-├── research/             # Sreeparna Dutta Project Paper PDF, 10-Slide PPT PDF & BibTeX
+├── research/             # Sreeparna Dutta Project Paper PDF, 10-Slide PPT PDF, 10 live screenshots & BibTeX
 ├── docs/                 # Architecture, database design, installation & viva preparation guides
 ├── tests/                # Automated Pytest integration & security tests
 ├── render.yaml           # Free Render Blueprint deployment config
