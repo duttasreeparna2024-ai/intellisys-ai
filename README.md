@@ -4,15 +4,28 @@
 
 ### Autonomous Computer Health Intelligence, Explainable AI Diagnostics, Thermal Anomaly Forecasting, Behavioral Security & Counterfactual Causal Digital Twin
 
+[![Live Website](https://img.shields.io/badge/LIVE_PREVIEW-intellisys--ai.onrender.com-10B981?style=for-the-badge&logo=render&logoColor=white)](https://intellisys-ai.onrender.com)
 [![Research](https://img.shields.io/badge/RESEARCH--GRADE-AI%20ENGINEERING-8B5CF6?style=for-the-badge)](#)
 [![Domain](https://img.shields.io/badge/PROJECT-INTELLIGENT%20SYSTEMS-06B6D4?style=for-the-badge)](#)
 [![Tests](https://img.shields.io/badge/VERIFIED-10_PYTEST_%7C_2_VITEST-10B981?style=for-the-badge)](#-testing--verification)
 
 **From Monitoring Computer Performance to Understanding, Predicting and Simulating System Behaviour.**
 
-[Overview](#-overview) • [Demo Gallery](#-live-demo-gallery) • [Architecture](#-system-architecture) • [CausalMind](#-causalmind-ai--counterfactual-digital-twin) • [Results](#-experimental-results) • [Paper & PPT](#-research-paper--presentation) • [Install](#-installation--execution)
+[Live Preview](#-live-website-preview) • [Overview](#-overview--problem-solved) • [Demo Gallery](#-live-demo-gallery) • [Architecture](#-system-architecture) • [CausalMind](#-causalmind-ai--mathematical-foundations) • [Results](#-experimental-results) • [Paper & PPT](#-research-paper--presentation) • [Install](#-installation--execution)
 
 </div>
+
+---
+
+## 🌐 Live Website Preview
+
+> ### 🚀 **[Open Live Website Preview → `https://intellisys-ai.onrender.com`](https://intellisys-ai.onrender.com)**
+> **Swagger / OpenAPI Docs:** [`https://intellisys-ai.onrender.com/docs`](https://intellisys-ai.onrender.com/docs)
+
+### How Evaluators Can Test the Live Preview in 30 Seconds
+1. **Wake-Up Note:** Hosted on Render Free Tier — if the server has been idle, the first load takes ~40–50 seconds to spin up.
+2. **Real-Time Mode (`LIVE`):** Starts streaming live container telemetry (`CPU`, `RAM`, `Disk`, `Network`, `Processes`) at **1 Hz** via WebSockets automatically.
+3. **Interactive Fault Lab (`SIMULATION DATA`):** Click **`SIMULATION DATA`** in the top navigation bar (or **`Interview Viva Mode`** in the bottom-left sidebar) to inject 10 controlled scenarios (`RAM Memory Leak`, `Thermal Throttling 96°C`, `Disk I/O Thrashing`, `Simulated Cryptominer`) and watch **XGBoost + Exact TreeSHAP**, **Thermal Forecasting**, **Static Security Scanner**, and **CausalMind Counterfactuals** respond in real time!
 
 ---
 
@@ -169,7 +182,7 @@ intellisys-ai/
 ├── frontend/      # React 18 + TypeScript + Tailwind CSS + Recharts (src/, configs)
 ├── local-agent/   # Standalone localhost-only Python telemetry & security agent
 ├── ml/            # train_all.py, CSV datasets (ml/datasets/), trained .joblib models (ml/artifacts/)
-├── research/      # Sreeparna Dutta Paper PDF, 10-Slide PPT PDF, 10 live screenshots & BibTeX
+├── research/      # Sreeparna Dutta Paper PDF, 10-Slide PPT PDF, 5 live screenshots & BibTeX
 ├── docs/          # Architecture, DB design, installation & Viva Q&A guides
 ├── tests/         # Pytest integration & security suite
 └── render.yaml, Dockerfile, docker-compose.yml, start_dev.ps1, start_dev.sh
